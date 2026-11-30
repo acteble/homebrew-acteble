@@ -7,7 +7,6 @@ cask "acteble" do
   desc "Desktop client for the Acteble platform"
   homepage "https://acteble.com/"
 
-  auto_updates true
   depends_on macos: :big_sur
 
   app "Acteble.app"
