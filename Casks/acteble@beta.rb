@@ -1,9 +1,9 @@
 cask "acteble@beta" do
   conflicts_with cask: "acteble"
-  version "0.0.0-beta.3503"
-  sha256 "eea5b600e2d5a8a7d3dd337c05937672c486c6f1e4f5f824930d1155dfe59268" # release-bumped
+  version "0.0.0-beta.3507"
+  sha256 "06e50bc12f33b512b73f269046eac3f032bd62982e08c7503f3b2e77642cab7f" # release-bumped
 
-  url "https://github.com/acteble/homebrew-acteble/releases/download/v0.0.0-beta.3503/Acteble-0.0.0-beta.3503.dmg"
+  url "https://github.com/acteble/homebrew-acteble/releases/download/v0.0.0-beta.3507/Acteble-0.0.0-beta.3507.dmg"
   name "Acteble"
   desc "Desktop client for the Acteble platform (beta)"
   homepage "https://acteble.com/"
